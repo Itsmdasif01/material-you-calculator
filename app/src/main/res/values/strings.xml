@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="cd_modes">Switch mode</string>
+    <string name="cd_history">History</string>
+    <string name="cd_more">More options</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_ac">All clear</string>
+    <string name="cd_paren">Parentheses</string>
+    <string name="cd_percent">Percent</string>
+    <string name="cd_div">Divide</string>
+    <string name="cd_mul">Multiply</string>
+    <string name="cd_sub">Minus</string>
+    <string name="cd_add">Plus</string>
+    <string name="cd_dot">Decimal point</string>
+    <string name="cd_eq">Equals</string>
+    <string name="cd_copy_result">Copy result</string>
+</resources>

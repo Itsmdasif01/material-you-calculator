@@ -1,0 +1,32 @@
+# Build & Gradle
+*.iml
+.gradle/
+.kotlin/
+build/
+app/build/
+.cxx/
+captures/
+.externalNativeBuild/
+
+# Android Studio / IDE
+.idea/
+*.ipr
+*.iws
+*.swp
+*~
+
+# Local config & secrets (NEVER commit!)
+local.properties
+*.jks
+*.keystore
+*.p12
+*.idsig
+signing.properties
+
+# Binaries (attach APKs to GitHub Releases instead)
+*.apk
+*.aab
+
+# OS
+.DS_Store
+Thumbs.db

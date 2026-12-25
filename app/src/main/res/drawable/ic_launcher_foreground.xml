@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top-left circle: Plus (center 41,41 r=11) -->
+    <path
+        android:fillColor="@color/ic_tile_num"
+        android:pathData="M41,30a11,11 0,1 0,0 22a11,11 0,1 0,0 -22z" />
+    <path
+        android:pathData="M41,36.2L41,45.8M36.2,41L45.8,41"
+        android:strokeColor="@color/ic_glyph_light"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6" />
+
+    <!-- Top-right circle: Minus (center 67,41 r=11) -->
+    <path
+        android:fillColor="@color/ic_tile_op"
+        android:pathData="M67,30a11,11 0,1 0,0 22a11,11 0,1 0,0 -22z" />
+    <path
+        android:pathData="M62.2,41L71.8,41"
+        android:strokeColor="@color/ic_glyph_light"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6" />
+
+    <!-- Bottom-left circle: Multiply (center 41,67 r=11) -->
+    <path
+        android:fillColor="@color/ic_tile_op"
+        android:pathData="M41,56a11,11 0,1 0,0 22a11,11 0,1 0,0 -22z" />
+    <path
+        android:pathData="M37.6,63.6L44.4,70.4M44.4,63.6L37.6,70.4"
+        android:strokeColor="@color/ic_glyph_light"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6" />
+
+    <!-- Bottom-right accent circle: Equals (center 67,67 r=11) -->
+    <path
+        android:fillColor="@color/ic_tile_eq"
+        android:pathData="M67,56a11,11 0,1 0,0 22a11,11 0,1 0,0 -22z" />
+    <path
+        android:pathData="M62.4,64.6L71.6,64.6M62.4,69.4L71.6,69.4"
+        android:strokeColor="@color/ic_glyph_dark"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6" />
+</vector>

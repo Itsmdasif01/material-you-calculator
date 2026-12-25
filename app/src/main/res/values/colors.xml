@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#FF16100D</color>
+    <color name="bg_display">#FF231B16</color>
+    <color name="display_handle">#FFC9B6AA</color>
+
+    <color name="text_primary">#FFFAF2EE</color>
+    <color name="text_secondary">#FFC9B6AA</color>
+    <color name="text_error">#FFFDA4AF</color>
+
+    <color name="btn_num_bg">#FF281D17</color>
+    <color name="btn_num_fg">#FFF5EBE6</color>
+
+    <color name="btn_op_bg">#FF553A2C</color>
+    <color name="btn_op_fg">#FFF8EDE6</color>
+
+    <color name="btn_ac_bg">#FF3E4D1D</color>
+    <color name="btn_ac_fg">#FFEDF3D2</color>
+
+    <color name="btn_eq_bg">#FFF7A780</color>
+    <color name="btn_eq_fg">#FF341608</color>
+
+    <color name="surface_elevated">#FF211814</color>
+    <color name="surface_chip">#FF382A23</color>
+    <color name="icon_tint">#FFFAF2EE</color>
+    <color name="divider">#16FFF0E6</color>
+
+    <color name="ic_bg">#FF16100D</color>
+    <color name="ic_tile_num">#FF281D17</color>
+    <color name="ic_tile_op">#FF553A2C</color>
+    <color name="ic_tile_eq">#FFF7A780</color>
+    <color name="ic_glyph_dark">#FF341608</color>
+    <color name="ic_glyph_light">#FFF5EBE6</color>
+</resources>

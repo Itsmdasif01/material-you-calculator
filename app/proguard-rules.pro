@@ -1,0 +1,6 @@
+-keep class dev.m3.calculator.data.** { *; }
+-keep class dev.m3.calculator.service.** { *; }
+-keep class dev.m3.calculator.widget.** { *; }
+-keep class dev.m3.calculator.MainActivity { *; }
+-keepattributes Signature,InnerClasses,EnclosingMethod,*Annotation*
+-dontwarn kotlinx.coroutines.**
